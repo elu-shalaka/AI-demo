@@ -1,0 +1,5 @@
+To run : 
+venv\Scripts\activate.bat
+
+python -m uvicorn main:app --reload
+to run with different posr: python -m uvicorn main:app --reload --port 8001
